@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Registration — RentSphere</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="rs-demo-strip"></div>
+  <div id="rs-site-header"></div>
+
+  <main class="auth-page">
+    <section class="auth-aside">
+      <div>
+        <span class="hero-badge">Create Account</span>
+        <h1>Join RentSphere in Minutes</h1>
+        <p>Register once to reserve commercial photography gear, workstations, projectors, power tools, and event systems.</p>
+        <ul class="auth-feature-list">
+          <li><span class="auth-feature-dot">&#10003;</span> Book multiple units across custom rental dates</li>
+          <li><span class="auth-feature-dot">&#10003;</span> Transparent refundable security deposits</li>
+          <li><span class="auth-feature-dot">&#10003;</span> Full rental history &amp; billing breakdown</li>
+        </ul>
+      </div>
+
+      <div class="auth-demo-box">
+        <h3>Account Security</h3>
+        <p>Your account is stored securely in MySQL with server-side validation, unique email enforcement, and PHP <code>password_hash()</code> encryption.</p>
+      </div>
+    </section>
+
+    <section class="auth-main">
+      <div class="auth-card auth-card-wide">
+        <div class="auth-card-header">
+          <h2>Customer Registration</h2>
+          <p>Fill in your contact details to create your RentSphere customer account.</p>
+        </div>
+
+        <div id="register-alert" class="alert" hidden></div>
+
+        <form id="register-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="reg-name">Full Name <span class="required">*</span></label>
+              <input type="text" id="reg-name" class="form-control" placeholder="e.g. Rohan Verma" required>
+              <span class="form-error" id="err-reg-name"></span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="reg-email">Email Address <span class="required">*</span></label>
+              <input type="email" id="reg-email" class="form-control" placeholder="rohan@example.com" required>
+              <span class="form-error" id="err-reg-email"></span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="reg-phone">Phone Number <span class="required">*</span></label>
+              <input type="tel" id="reg-phone" class="form-control" placeholder="+91 98765 43210" required>
+              <span class="form-error" id="err-reg-phone"></span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="reg-city">City <span class="required">*</span></label>
+              <input type="text" id="reg-city" class="form-control" placeholder="e.g. Bengaluru" required>
+              <span class="form-error" id="err-reg-city"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="reg-address">Street Address <span class="required">*</span></label>
+            <input type="text" id="reg-address" class="form-control" placeholder="House / Office No., Street, Area" required>
+            <span class="form-error" id="err-reg-address"></span>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="reg-password">Password <span class="required">*</span></label>
+              <div class="password-field">
+                <input type="password" id="reg-password" class="form-control" placeholder="Min. 8 characters" required>
+                <button type="button" class="password-toggle" data-target="reg-password" aria-label="Show password">Show</button>
+              </div>
+              <div class="strength-meter">
+                <div class="strength-bars">
+                  <div class="strength-bar"></div>
+                  <div class="strength-bar"></div>
+                  <div class="strength-bar"></div>
+                  <div class="strength-bar"></div>
+                </div>
+                <div class="strength-text" id="reg-strength-text">Enter at least 8 characters</div>
+              </div>
+              <span class="form-error" id="err-reg-password"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="reg-confirm-password">Confirm Password <span class="required">*</span></label>
+              <div class="password-field">
+                <input type="password" id="reg-confirm-password" class="form-control" placeholder="Re-enter password" required>
+                <button type="button" class="password-toggle" data-target="reg-confirm-password" aria-label="Show password">Show</button>
+              </div>
+              <span class="form-error" id="err-reg-confirm"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="checkbox-label">
+              <input type="checkbox" id="reg-terms">
+              <span>I agree to the RentSphere Rental Terms &amp; Conditions and security deposit policies.</span>
+            </label>
+            <span class="form-error" id="err-reg-terms"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-block">Create Customer Account</button>
+        </form>
+
+        <div class="auth-footer-links">
+          Already have an account? <a href="login.html">Sign In Here</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+  <script>
+    RentSphereUI.initPublicHeaderAndFooter('register');
+    RentSphereAuth.initRegisterPage();
+  </script>
+</body>
+</html>

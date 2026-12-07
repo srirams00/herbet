@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RentSphere — Online Equipment Rental &amp; Asset Booking System</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="rs-demo-strip"></div>
+  <div id="rs-site-header"></div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-badge">Commercial Equipment &amp; Asset Rental Platform</span>
+          <h1 class="hero-title">Rent Smarter. <span>Work Better.</span></h1>
+          <p class="hero-subtitle">
+            Browse verified cameras, workstations, projectors, audio systems, power tools, and construction gear. Check date availability in real time and book online with transparent daily ₹ rates.
+          </p>
+
+          <form class="hero-search-bar" id="hero-search-form" role="search" aria-label="Equipment search">
+            <label for="hero-search-input" class="sr-only">Search equipment</label>
+            <input type="text" id="hero-search-input" placeholder="Search cameras, laptops, drills, projectors..." autocomplete="off">
+            <button type="submit" class="btn btn-primary">Search Gear</button>
+          </form>
+
+          <div class="hero-cta-row">
+            <a href="equipment.html" class="btn btn-primary btn-lg">Browse Equipment</a>
+            <a href="register.html" class="btn btn-outline-light btn-lg">Create Free Account</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="hero-metric">
+              <strong>16+ Pro Models</strong>
+              <span>Across 8 specialized categories</span>
+            </div>
+            <div class="hero-metric">
+              <strong>Date-Conflict Safe</strong>
+              <span>Overlap-checked availability</span>
+            </div>
+            <div class="hero-metric">
+              <strong>₹450 – ₹3,200</strong>
+              <span>Transparent daily INR rates</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img src="assets/images/hero-equipment.jpg" alt="Commercial cameras, audio speakers, projectors, and power tools at RentSphere warehouse">
+          <div class="hero-visual-caption">
+            <div>
+              <strong>Ready-to-Deploy Rental Fleet</strong>
+              <span>Inspected &amp; calibrated before every dispatch</span>
+            </div>
+            <a href="equipment.html" class="btn btn-primary btn-sm">Explore Catalog</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Equipment Categories -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Equipment Categories</span>
+            <h2 class="section-title">Popular Rental Categories</h2>
+            <p class="section-subtitle">Find industrial, production, and corporate hardware tailored to your exact project schedule.</p>
+          </div>
+          <a href="equipment.html" class="btn btn-outline">View Full Catalog</a>
+        </div>
+        <div class="categories-grid" id="home-categories-grid"></div>
+      </div>
+    </section>
+
+    <!-- Featured Equipment -->
+    <section class="section" style="background-color: var(--color-white); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Top Rated Gear</span>
+            <h2 class="section-title">Featured Equipment</h2>
+            <p class="section-subtitle">High-demand assets ready for immediate reservation with live availability checks.</p>
+          </div>
+          <a href="equipment.html" class="btn btn-primary btn-sm">Browse All Equipment</a>
+        </div>
+        <div class="equipment-grid" id="home-featured-grid"></div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Simple 4-Step Process</span>
+            <h2 class="section-title">How RentSphere Works</h2>
+            <p class="section-subtitle">From browsing specs to returning equipment, every stage is tracked transparently.</p>
+          </div>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-number">01</div>
+            <h3>Browse &amp; Filter</h3>
+            <p>Explore equipment by category, daily rental price, availability, and technical specifications.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-number">02</div>
+            <h3>Check Date Availability</h3>
+            <p>Pick your rental start date, end date, and quantity to verify real-time overlap-free stock.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-number">03</div>
+            <h3>Submit Booking Request</h3>
+            <p>Review inclusive-day billing and security deposit upfront, then submit for fast admin approval.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-number">04</div>
+            <h3>Pick Up &amp; Return</h3>
+            <p>Collect inspected equipment, settle cash or UPI payment, and receive your refundable deposit on return.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="section" style="background-color: var(--color-white); border-top: 1px solid var(--color-border);">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Why Choose RentSphere</span>
+            <h2 class="section-title">Built for Professionals &amp; Teams</h2>
+          </div>
+        </div>
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-icon">&#9733;</div>
+            <div>
+              <h3>Quality-Inspected Fleet</h3>
+              <p>Every camera, workstation, and power tool undergoes pre-issue testing and condition logging.</p>
+            </div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">&#8377;</div>
+            <div>
+              <h3>Clear INR Pricing</h3>
+              <p>Inclusive calendar-day rates and refundable security deposits shown before you commit.</p>
+            </div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">&#128197;</div>
+            <div>
+              <h3>Conflict-Free Scheduling</h3>
+              <p>Date-overlap checks protect your reservation against double-booking across active rentals.</p>
+            </div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">&#128202;</div>
+            <div>
+              <h3>Centralized Tracking</h3>
+              <p>Track pending approvals, active custody, invoices, and return settlements from one dashboard.</p>
+            </div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">&#128737;</div>
+            <div>
+              <h3>Fair Deposit Settlement</h3>
+              <p>Automated late-fee and return inspection calculations ensure transparent deposit refunds.</p>
+            </div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">&#9889;</div>
+            <div>
+              <h3>Zero Capital Lock-in</h3>
+              <p>Scale up for short shoots, construction milestones, or corporate events without buying assets.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Need Equipment for Your Next Project?</h2>
+            <p>Sign up in under a minute or explore our live catalog to reserve the tools and hardware your team needs.</p>
+          </div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <a href="equipment.html" class="btn btn-primary btn-lg">Browse Equipment</a>
+            <a href="contact.html" class="btn btn-outline-light btn-lg">Talk to Our Team</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="rs-site-footer"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    (async function () {
+      await RentSphereUI.initPublicHeaderAndFooter('home');
+
+      const searchForm = document.getElementById('hero-search-form');
+      searchForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const q = document.getElementById('hero-search-input').value.trim();
+        window.location.href = q ? `equipment.html?search=${encodeURIComponent(q)}` : 'equipment.html';
+      });
+
+      const ICON_SVG = {
+        'icon-camera': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>',
+        'icon-laptop': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16"/></svg>',
+        'icon-projector': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="10" rx="2"/><circle cx="16" cy="12" r="2.5"/><path d="M6 11h4M6 13h2M6 17v2M18 17v2"/></svg>',
+        'icon-audio': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="14" r="4"/><path d="M12 6h.01"/></svg>',
+        'icon-construction': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v2z"/><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5"/><path d="M4 15v-3a6 6 0 0 1 6-6"/><path d="M14 6a6 6 0 0 1 6 6v3"/></svg>',
+        'icon-event': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>',
+        'icon-powertool': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>',
+        'icon-office': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>'
+      };
+
+      const catRes = await RentSphereAPI.getCategories();
+      const catGrid = document.getElementById('home-categories-grid');
+      if (catRes.success && catGrid) {
+        catGrid.innerHTML = catRes.data.map((cat) => `
+          <a href="equipment.html?category=${encodeURIComponent(cat.id)}" class="category-card">
+            <div class="category-icon">${ICON_SVG[cat.icon] || ICON_SVG['icon-powertool']}</div>
+            <h3>${RentSphereUI.escapeHTML(cat.name)}</h3>
+            <p>${RentSphereUI.escapeHTML(cat.description)}</p>
+            <span class="category-count">${cat.equipmentCount} item(s) available &rarr;</span>
+          </a>
+        `).join('');
+      }
+
+      const eqRes = await RentSphereAPI.getEquipmentList({ featuredOnly: true });
+      const featGrid = document.getElementById('home-featured-grid');
+      if (eqRes.success && featGrid) {
+        featGrid.innerHTML = eqRes.data.slice(0, 6).map((eq) => RentSphereUI.renderEquipmentCard(eq)).join('');
+      }
+    })();
+  </script>
+</body>
+</html>

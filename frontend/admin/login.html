@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administrator Login — RentSphere</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/auth.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <div id="rs-demo-strip"></div>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="../index.html" class="brand-logo">
+        <img src="../assets/icons/logo.svg" alt="RentSphere logo">
+        <span>Rent<em>Sphere</em></span>
+      </a>
+      <div class="nav-actions" style="display:flex;">
+        <a href="../index.html" class="btn btn-outline btn-sm">&larr; Public Site</a>
+        <a href="../login.html" class="btn btn-dark btn-sm">Customer Login</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="auth-page">
+    <section class="auth-aside auth-aside-admin">
+      <div>
+        <span class="hero-badge">Operations Control Center</span>
+        <h1>Administrator Console</h1>
+        <p>Manage equipment fleet inventory, approve customer bookings, record cash/UPI settlements, process returns, and export analytical reports.</p>
+        <ul class="auth-feature-list">
+          <li><span class="auth-feature-dot">&#10003;</span> Stock conflict verification before booking approval</li>
+          <li><span class="auth-feature-dot">&#10003;</span> Automated late-fee &amp; deposit refund computation</li>
+          <li><span class="auth-feature-dot">&#10003;</span> Printable &amp; CSV-exportable operational reports</li>
+        </ul>
+      </div>
+
+      <div class="auth-demo-box">
+        <h3>Temporary Demo Admin Credentials</h3>
+        <p>Initialized via CLI <code>scripts/seed_admin.php</code> with hashed password. Change these temporary credentials before public deployment.</p>
+        <p class="font-mono" style="font-size:0.82rem; color:#FFFFFF;">Email: admin@rentsphere.com<br>Password: Admin@123</p>
+        <button type="button" id="btn-fill-demo-admin" class="btn btn-primary btn-sm">Fill Demo Admin</button>
+      </div>
+    </section>
+
+    <section class="auth-main">
+      <div class="auth-card">
+        <div class="auth-card-header">
+          <h2>Admin Sign In</h2>
+          <p>Enter administrator credentials to open the management console.</p>
+        </div>
+
+        <div id="admin-login-alert" class="alert" hidden></div>
+
+        <form id="admin-login-form" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="admin-email">Administrator Email <span class="required">*</span></label>
+            <input type="email" id="admin-email" class="form-control" placeholder="admin@rentsphere.in" autocomplete="username" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="admin-password">Password <span class="required">*</span></label>
+            <div class="password-field">
+              <input type="password" id="admin-password" class="form-control" placeholder="Enter admin password" autocomplete="current-password" required>
+              <button type="button" class="password-toggle" data-target="admin-password" aria-label="Show password">Show</button>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-dark btn-lg btn-block">Access Admin Dashboard</button>
+        </form>
+
+        <div class="auth-footer-links">
+          Looking for customer booking portal? <a href="../login.html">Customer Login</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/auth.js"></script>
+  <script>
+    RentSphereUI.initPublicHeaderAndFooter('admin-login');
+    RentSphereAuth.initAdminLoginPage();
+  </script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile — RentSphere Customer</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/customer.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <div class="portal-shell">
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+    <aside class="portal-sidebar" id="customer-sidebar"></aside>
+
+    <div class="portal-main">
+      <header class="portal-topbar" id="customer-topbar"></header>
+
+      <main class="portal-content">
+        <div class="portal-grid-2">
+          <div class="card">
+            <div class="card-header">
+              <h2 class="card-title">Personal Information</h2>
+              <span id="prof-status-badge"></span>
+            </div>
+            <div class="card-body">
+              <form id="profile-update-form">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label class="form-label" for="prof-name">Full Name</label>
+                    <input type="text" id="prof-name" class="form-control" required>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="prof-email">Email Address</label>
+                    <input type="email" id="prof-email" class="form-control" readonly style="background:var(--color-bg);">
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label class="form-label" for="prof-phone">Phone Number</label>
+                    <input type="tel" id="prof-phone" class="form-control" required>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="prof-city">City</label>
+                    <input type="text" id="prof-city" class="form-control" required>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="prof-address">Address</label>
+                  <input type="text" id="prof-address" class="form-control" required>
+                </div>
+                <p class="text-muted" style="font-size:0.85rem; margin-bottom:16px;">Member since: <strong id="prof-reg-date">-</strong></p>
+                <button type="submit" class="btn btn-primary">Save Profile Changes</button>
+              </form>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h2 class="card-title">Change Password</h2>
+            </div>
+            <div class="card-body">
+              <form id="password-change-form">
+                <div class="form-group">
+                  <label class="form-label" for="pwd-current">Current Password</label>
+                  <input type="password" id="pwd-current" class="form-control" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="pwd-new">New Password</label>
+                  <input type="password" id="pwd-new" class="form-control" minlength="8" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="pwd-confirm">Confirm New Password</label>
+                  <input type="password" id="pwd-confirm" class="form-control" minlength="8" required>
+                </div>
+                <button type="submit" class="btn btn-dark">Update Password</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/customer.js"></script>
+  <script>
+    RentSphereCustomer.initCustomerProfile();
+  </script>
+</body>
+</html>

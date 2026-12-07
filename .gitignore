@@ -1,0 +1,14 @@
+# RentSphere - Git Ignore Rules
+# Exclude local secrets, private data, logs, and temporary files
+
+backend/config/database.local.php
+database/backups/*.sql
+*.log
+logs/
+tmp/
+.DS_Store
+Thumbs.db
+desktop.ini
+uploads/equipment/*
+!uploads/equipment/.gitkeep
+!uploads/.htaccess

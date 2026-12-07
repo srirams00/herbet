@@ -1,0 +1,5 @@
+/* RentSphere Local Typography Definitions (100% Offline Ready) */
+:root {
+  --font-sans: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'Cascadia Code', 'Consolas', 'Courier New', monospace;
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Equipment Catalog — RentSphere</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="rs-demo-strip"></div>
+  <div id="rs-site-header"></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Equipment Catalog</span></div>
+      <h1>Equipment Rental Catalog</h1>
+      <p>Filter by category, daily rental rate in ₹, and real-time fleet availability.</p>
+    </div>
+  </section>
+
+  <main class="section-sm">
+    <div class="container catalog-layout">
+      <!-- Sidebar Filters -->
+      <aside class="filter-panel" aria-label="Catalog Filters">
+        <div class="filter-panel-header">
+          <h2 style="font-size:1.0625rem; font-weight:700;">Filters</h2>
+          <button type="button" id="filter-reset" class="btn btn-ghost btn-sm">Reset All</button>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="filter-search">Search Equipment</label>
+          <input type="text" id="filter-search" class="form-control" placeholder="Keyword, model, ID...">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="filter-category">Category</label>
+          <select id="filter-category" class="form-control"></select>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="filter-min-price">Min ₹/day</label>
+            <input type="number" id="filter-min-price" class="form-control" min="0" placeholder="0">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="filter-max-price">Max ₹/day</label>
+            <input type="number" id="filter-max-price" class="form-control" min="0" placeholder="5000">
+          </div>
+        </div>
+
+        <div class="form-group" style="margin-bottom:0;">
+          <label class="form-label" for="filter-availability">Availability</label>
+          <select id="filter-availability" class="form-control">
+            <option value="all">All Equipment</option>
+            <option value="available">Available Now</option>
+            <option value="unavailable">Unavailable / Fully Booked</option>
+          </select>
+        </div>
+      </aside>
+
+      <!-- Catalog Results -->
+      <div>
+        <div class="catalog-toolbar">
+          <div id="catalog-count" style="font-weight:600; font-size:0.9375rem;">Loading equipment...</div>
+          <div class="catalog-toolbar-right">
+            <label for="filter-sort" style="font-size:0.875rem; color:var(--color-text-secondary);">Sort by:</label>
+            <select id="filter-sort" class="form-control" style="width:auto;">
+              <option value="featured">Featured First</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A to Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="equipment-grid" id="catalog-grid"></div>
+      </div>
+    </div>
+  </main>
+
+  <div id="rs-site-footer"></div>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/equipment.js"></script>
+  <script>
+    RentSphereUI.initPublicHeaderAndFooter('equipment');
+    RentSphereEquipment.initEquipmentCatalogPage();
+  </script>
+</body>
+</html>

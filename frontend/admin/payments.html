@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment Management — RentSphere Admin</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <div class="admin-shell" id="admin-shell">
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+    <aside class="admin-sidebar" id="admin-sidebar"></aside>
+
+    <div class="admin-main">
+      <header class="admin-topbar" id="admin-topbar"></header>
+
+      <main class="admin-content">
+        <div class="alert alert-info" style="font-size:0.875rem;">
+          <strong>Manual Payment Ledger:</strong> Record Cash, UPI, or Bank transfer settlements and derive booking payment status automatically from recorded transactions.
+        </div>
+
+        <div class="toolbar-bar">
+          <div class="toolbar-filters">
+            <input type="text" id="ap-search" class="form-control" placeholder="Search Payment ID, Booking ID, Customer...">
+            <select id="ap-status" class="form-control">
+              <option value="all">All Payment Statuses</option>
+              <option value="Paid">Paid</option>
+              <option value="Partially paid">Partially paid</option>
+              <option value="Pending">Pending</option>
+              <option value="Refunded">Refunded</option>
+            </select>
+          </div>
+          <button type="button" id="btn-record-payment" class="btn btn-primary">+ Record Manual Payment</button>
+        </div>
+
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Payment Ref</th>
+                <th>Booking Ref</th>
+                <th>Customer</th>
+                <th>Paid / Type</th>
+                <th>Deposit</th>
+                <th>Booking Total</th>
+                <th>Method</th>
+                <th>Status</th>
+                <th>Date</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="admin-payments-tbody"></tbody>
+          </table>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="payment-modal" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3>Record / Update Manual Payment</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">&times;</button>
+      </div>
+      <form id="payment-modal-form">
+        <div class="modal-body">
+          <input type="hidden" id="pay-edit-id">
+          <div class="form-group">
+            <label class="form-label" for="pay-booking-id">Select Booking <span class="required">*</span></label>
+            <select id="pay-booking-id" class="form-control" required></select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="pay-amount">Amount (₹) <span class="required">*</span></label>
+              <input type="number" id="pay-amount" class="form-control" min="1" step="0.01" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="pay-type">Payment Type</label>
+              <select id="pay-type" class="form-control">
+                <option value="Combined">Combined (Rental + Deposit)</option>
+                <option value="Rental">Rental Charge</option>
+                <option value="Security Deposit">Security Deposit</option>
+                <option value="Additional Charge">Additional Charge</option>
+                <option value="Refund">Refund</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="pay-method">Payment Method</label>
+              <select id="pay-method" class="form-control">
+                <option value="UPI">UPI</option>
+                <option value="Cash">Cash</option>
+                <option value="Bank transfer">Bank transfer</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="pay-status">Payment Status</label>
+              <select id="pay-status" class="form-control">
+                <option value="Paid">Paid</option>
+                <option value="Partially paid">Partially paid</option>
+                <option value="Pending">Pending</option>
+                <option value="Refunded">Refunded</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="pay-date">Payment Date</label>
+              <input type="date" id="pay-date" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="pay-reference">Transaction Reference / Receipt No.</label>
+              <input type="text" id="pay-reference" class="form-control" placeholder="e.g. UPI-99182231">
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" data-close-modal>Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Payment Record</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/admin.js"></script>
+  <script>
+    RentSphereAdmin.initAdminPayments();
+  </script>
+</body>
+</html>

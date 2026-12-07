@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Dashboard — RentSphere</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/customer.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <div class="portal-shell">
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+    <aside class="portal-sidebar" id="customer-sidebar"></aside>
+
+    <div class="portal-main">
+      <header class="portal-topbar" id="customer-topbar"></header>
+
+      <main class="portal-content">
+        <div class="stats-grid-5" id="customer-stats-grid"></div>
+
+        <div class="portal-grid-2">
+          <div class="card">
+            <div class="card-header">
+              <h2 class="card-title">Recent Bookings</h2>
+              <a href="my-bookings.html" class="btn btn-outline btn-sm">View All</a>
+            </div>
+            <div class="table-responsive" style="border:none; border-radius:0;">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Booking ID</th>
+                    <th>Equipment</th>
+                    <th>Dates</th>
+                    <th>Total</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="customer-recent-bookings"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:20px;">
+            <div class="card">
+              <div class="card-header">
+                <h2 class="card-title">Upcoming &amp; Active Dates</h2>
+              </div>
+              <div class="card-body">
+                <div class="upcoming-list" id="customer-upcoming-list"></div>
+              </div>
+            </div>
+
+            <div class="card" style="background:var(--color-black); color:var(--color-white);">
+              <div class="card-body">
+                <h3 style="margin-bottom:8px;">Need More Equipment?</h3>
+                <p style="font-size:0.875rem; color:#CBD5E1; margin-bottom:16px;">Browse our full catalog of cameras, laptops, projectors, and industrial tools with live date availability.</p>
+                <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                  <a href="../equipment.html" class="btn btn-primary btn-sm">Browse Equipment</a>
+                  <a href="booking.html" class="btn btn-outline-light btn-sm">Quick Book</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/customer.js"></script>
+  <script>
+    RentSphereCustomer.initCustomerDashboard();
+  </script>
+</body>
+</html>

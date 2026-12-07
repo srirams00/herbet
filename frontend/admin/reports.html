@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reports — RentSphere Admin</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <div class="admin-shell" id="admin-shell">
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+    <aside class="admin-sidebar" id="admin-sidebar"></aside>
+
+    <div class="admin-main">
+      <header class="admin-topbar" id="admin-topbar"></header>
+
+      <main class="admin-content">
+        <div class="report-tabs no-print">
+          <button type="button" class="report-tab active" data-report="daily">Daily Rental</button>
+          <button type="button" class="report-tab" data-report="monthly">Monthly Rental</button>
+          <button type="button" class="report-tab" data-report="usage">Equipment Usage</button>
+          <button type="button" class="report-tab" data-report="revenue">Revenue &amp; Payments</button>
+          <button type="button" class="report-tab" data-report="bookings">Booking History</button>
+          <button type="button" class="report-tab" data-report="overdue">Overdue Rentals</button>
+          <button type="button" class="report-tab" data-report="returns">Equipment Returns</button>
+        </div>
+
+        <div class="toolbar-bar no-print">
+          <div class="toolbar-filters">
+            <div>
+              <label for="rep-start-date" style="font-size:0.8rem; color:var(--color-text-secondary); margin-right:6px;">From:</label>
+              <input type="date" id="rep-start-date" class="form-control">
+            </div>
+            <div>
+              <label for="rep-end-date" style="font-size:0.8rem; color:var(--color-text-secondary); margin-right:6px;">To:</label>
+              <input type="date" id="rep-end-date" class="form-control">
+            </div>
+            <select id="rep-category" class="form-control">
+              <option value="">All Categories</option>
+            </select>
+            <button type="button" id="btn-rep-apply" class="btn btn-dark btn-sm">Apply Filters</button>
+            <button type="button" id="btn-rep-reset" class="btn btn-outline btn-sm">Reset</button>
+          </div>
+          <div class="action-btn-group">
+            <button type="button" id="btn-rep-print" class="btn btn-outline btn-sm">Print Report</button>
+            <button type="button" id="btn-rep-csv" class="btn btn-primary btn-sm">Export CSV</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2 class="card-title" id="rep-table-title">Daily Rental Report</h2>
+          </div>
+          <div class="table-responsive" style="border:none; border-radius:0;">
+            <table class="data-table">
+              <thead id="rep-thead"></thead>
+              <tbody id="rep-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/admin.js"></script>
+  <script>
+    RentSphereAdmin.initAdminReports();
+  </script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+/* Responsive Breakpoints */
+
+@media (max-width: 1120px) {
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .equipment-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .steps-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .stats-grid-5 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .admin-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .admin-charts-grid,
+  .portal-grid-2,
+  .booking-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 960px) {
+  .hero-grid,
+  .details-layout,
+  .catalog-layout,
+  .auth-page {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-panel {
+    position: static;
+  }
+
+  .auth-aside {
+    padding: 36px 24px;
+    border-right: none;
+    border-bottom: 4px solid var(--color-primary);
+  }
+
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Collapsible Mobile Sidebars for Customer & Admin */
+  .portal-sidebar,
+  .admin-sidebar {
+    transform: translateX(-100%);
+  }
+
+  .portal-sidebar.mobile-open,
+  .admin-sidebar.mobile-open {
+    transform: translateX(0);
+  }
+
+  .portal-main,
+  .admin-main,
+  .admin-shell.sidebar-collapsed .admin-main {
+    margin-left: 0;
+  }
+
+  .mobile-sidebar-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .sidebar-collapse-btn {
+    display: none;
+  }
+
+  .portal-topbar-left,
+  .admin-topbar-left {
+    min-width: 0;
+    flex: 1;
+  }
+
+  .portal-topbar-title,
+  .admin-topbar-left h1 {
+    font-size: 1rem !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .portal-topbar .badge,
+  .admin-topbar-right {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-links,
+  .nav-actions {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 44px 0;
+  }
+
+  .hero-title {
+    font-size: 2.15rem;
+  }
+
+  .hero-visual img {
+    height: 260px;
+  }
+
+  .hero-search-bar {
+    flex-direction: column;
+  }
+
+  .section {
+    padding: 44px 0;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .equipment-grid,
+  .categories-grid,
+  .steps-grid,
+  .benefits-grid,
+  .form-row,
+  .stats-grid-5 {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-banner {
+    padding: 28px 22px;
+  }
+
+  .portal-content,
+  .admin-content {
+    padding: 18px 14px;
+  }
+
+  .portal-topbar,
+  .admin-topbar {
+    padding: 0 14px;
+  }
+}
+
+@media (max-width: 540px) {
+  .admin-stats-grid,
+  .footer-grid,
+  .hero-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-card-wide {
+    grid-column: span 1;
+  }
+
+  .auth-card {
+    padding: 24px 18px;
+  }
+
+  .equipment-card-actions {
+    grid-template-columns: 1fr;
+  }
+}

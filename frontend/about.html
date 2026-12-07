@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — RentSphere</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="rs-demo-strip"></div>
+  <div id="rs-site-header"></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>About RentSphere</span></div>
+      <h1>About RentSphere</h1>
+      <p>Modern online equipment rental and asset booking management built for reliability and transparency.</p>
+    </div>
+  </section>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="details-layout" style="align-items:center;">
+          <div>
+            <span class="section-eyebrow">Project Introduction</span>
+            <h2 class="section-title" style="margin-bottom:14px;">Smart Access to Commercial-Grade Equipment</h2>
+            <p class="text-muted" style="margin-bottom:14px;">
+              RentSphere is an Online Equipment Rental and Asset Booking Management System engineered to bridge the gap between specialized equipment fleets and professionals, agencies, event organizers, and contractors.
+            </p>
+            <p class="text-muted" style="margin-bottom:20px;">
+              Instead of relying on manual spreadsheets or phone inquiries, customers can verify date-specific availability, calculate inclusive rental fees in ₹ INR, submit booking requests online, and track issuance and returns from a dedicated dashboard.
+            </p>
+            <a href="equipment.html" class="btn btn-primary">Explore Equipment Fleet</a>
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <div style="margin-bottom:20px;">
+                <span class="section-eyebrow">Our Mission</span>
+                <h3 style="margin-bottom:6px;">Eliminate Asset Downtime &amp; Capital Waste</h3>
+                <p class="text-muted">Deliver inspected, ready-to-deploy hardware with transparent daily rates, conflict-free scheduling, and streamlined return settlements.</p>
+              </div>
+              <div style="padding-top:18px; border-top:1px solid var(--color-border);">
+                <span class="section-eyebrow">Our Vision</span>
+                <h3 style="margin-bottom:6px;">India's Most Dependable Equipment Ecosystem</h3>
+                <p class="text-muted">Empower creative studios, IT teams, and field engineers to access top-tier tools on demand without the burden of ownership or maintenance.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background:var(--color-white); border-top:1px solid var(--color-border); border-bottom:1px solid var(--color-border);">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">End-to-End Lifecycle</span>
+            <h2 class="section-title">How Our Rental Process Works</h2>
+          </div>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number">01</div>
+            <h3>Search &amp; Check Overlap</h3>
+            <p>Select dates and quantity. RentSphere checks overlapping approved and active rentals before confirming free stock.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">02</div>
+            <h3>Admin Verification</h3>
+            <p>Administrators review requests, re-verify stock conflicts, and approve or provide clear feedback if declined.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">03</div>
+            <h3>Issuance &amp; Payment</h3>
+            <p>Equipment is issued as Active, and cash or UPI payments (rental + refundable security deposit) are logged.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">04</div>
+            <h3>Inspection &amp; Refund</h3>
+            <p>Upon return, condition and return dates are checked, late/damage charges computed if any, and stock restored immediately.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Platform Advantages</span>
+            <h2 class="section-title">Key Benefits of Using RentSphere</h2>
+          </div>
+        </div>
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-icon">&#10003;</div>
+            <div>
+              <h3>Predictable Billing</h3>
+              <p>Inclusive calendar-day pricing ensures zero hidden fees between quote and invoice.</p>
+            </div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">&#128274;</div>
+            <div>
+              <h3>Verified Custody</h3>
+              <p>Every asset handover and return condition is documented for customer and admin peace of mind.</p>
+            </div>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">&#128200;</div>
+            <div>
+              <h3>Actionable Reports</h3>
+              <p>Administrators can export daily, monthly, usage, revenue, and overdue reports as CSV or printouts.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="rs-site-footer"></div>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    RentSphereUI.initPublicHeaderAndFooter('about');
+  </script>
+</body>
+</html>

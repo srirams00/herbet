@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; FAQs — RentSphere</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="rs-demo-strip"></div>
+  <div id="rs-site-header"></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Contact Us</span></div>
+      <h1>Contact &amp; Support</h1>
+      <p>Questions about bulk corporate rentals, availability, or deposits? Reach our desk anytime.</p>
+    </div>
+  </section>
+
+  <main class="section-sm">
+    <div class="container">
+      <div class="details-layout">
+        <!-- Contact Form -->
+        <div class="card">
+          <div class="card-header">
+            <h2 class="card-title">Send Us a Message</h2>
+          </div>
+          <div class="card-body">
+            <div id="contact-alert" class="alert" hidden></div>
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="ct-name">Full Name <span class="required">*</span></label>
+                  <input type="text" id="ct-name" class="form-control" placeholder="e.g. Aarav Sharma" required>
+                  <span class="form-error" id="err-ct-name"></span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="ct-email">Email Address <span class="required">*</span></label>
+                  <input type="email" id="ct-email" class="form-control" placeholder="you@example.com" required>
+                  <span class="form-error" id="err-ct-email"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="ct-phone">Phone Number <span class="required">*</span></label>
+                  <input type="tel" id="ct-phone" class="form-control" placeholder="+91 98450 11223" required>
+                  <span class="form-error" id="err-ct-phone"></span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="ct-subject">Subject <span class="required">*</span></label>
+                  <input type="text" id="ct-subject" class="form-control" placeholder="e.g. Bulk projector rental quote" required>
+                  <span class="form-error" id="err-ct-subject"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="ct-message">Message <span class="required">*</span></label>
+                <textarea id="ct-message" class="form-control" rows="5" placeholder="Describe the equipment, dates, and quantity you need..." required></textarea>
+                <span class="form-error" id="err-ct-message"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg">Submit Inquiry</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Contact Details & FAQ -->
+        <div style="display:flex; flex-direction:column; gap:20px;">
+          <div class="card">
+            <div class="card-header">
+              <h2 class="card-title">RentSphere Operations Desk</h2>
+            </div>
+            <div class="card-body">
+              <table class="specs-table">
+                <tbody>
+                  <tr><th>Address</th><td>#42, 100 Feet Road, Indiranagar, Bengaluru 560038</td></tr>
+                  <tr><th>Email</th><td>support@rentsphere.in</td></tr>
+                  <tr><th>Phone</th><td>+91 80 4120 9900</td></tr>
+                  <tr><th>Dispatch Hours</th><td>Mon – Sat, 8:30 AM – 8:00 PM IST</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h2 class="card-title">Frequently Asked Questions</h2>
+            </div>
+            <div class="card-body">
+              <div class="faq-item open">
+                <button type="button" class="faq-question">How are rental days calculated? <span>+</span></button>
+                <div class="faq-answer">RentSphere uses inclusive calendar-day billing: Rental Days = (End Date &minus; Start Date) + 1. Booking from 10 Dec to 12 Dec counts as 3 rental days.</div>
+              </div>
+              <div class="faq-item">
+                <button type="button" class="faq-question">When is the security deposit refunded? <span>+</span></button>
+                <div class="faq-answer">Security deposits are refunded upon equipment return after verifying item condition and deducting any applicable late-return or damage charges.</div>
+              </div>
+              <div class="faq-item">
+                <button type="button" class="faq-question">Can I cancel a booking request? <span>+</span></button>
+                <div class="faq-answer">Yes. Customers can cancel any booking that is still in "Pending" status directly from the My Bookings page.</div>
+              </div>
+              <div class="faq-item" style="margin-bottom:0;">
+                <button type="button" class="faq-question">What payment methods are supported? <span>+</span></button>
+                <div class="faq-answer">We support Cash and UPI settlements at pickup or via desk recording. Online gateway integration is scheduled for Phase 2.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="rs-site-footer"></div>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    RentSphereUI.initPublicHeaderAndFooter('contact');
+
+    // FAQ Accordion
+    document.querySelectorAll('.faq-question').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        btn.parentElement.classList.toggle('open');
+      });
+    });
+
+    // Contact Form Validation & Simulated Submission
+    document.getElementById('contact-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const name = document.getElementById('ct-name').value.trim();
+      const email = document.getElementById('ct-email').value.trim();
+      const phone = document.getElementById('ct-phone').value.trim();
+      const subject = document.getElementById('ct-subject').value.trim();
+      const message = document.getElementById('ct-message').value.trim();
+      const alertEl = document.getElementById('contact-alert');
+
+      const setErr = (id, msg) => { document.getElementById(id).textContent = msg; };
+      let ok = true;
+
+      if (name.length < 2) { setErr('err-ct-name', 'Please enter your name.'); ok = false; } else setErr('err-ct-name', '');
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { setErr('err-ct-email', 'Enter a valid email.'); ok = false; } else setErr('err-ct-email', '');
+      if (phone.replace(/\D/g, '').length < 10) { setErr('err-ct-phone', 'Enter a valid 10-digit phone number.'); ok = false; } else setErr('err-ct-phone', '');
+      if (subject.length < 3) { setErr('err-ct-subject', 'Please enter a subject.'); ok = false; } else setErr('err-ct-subject', '');
+      if (message.length < 10) { setErr('err-ct-message', 'Message should be at least 10 characters.'); ok = false; } else setErr('err-ct-message', '');
+
+      if (!ok) return;
+
+      const res = await RentSphereAPI.submitContactInquiry({ name, email, phone, subject, message });
+      alertEl.hidden = false;
+      alertEl.className = res.success ? 'alert alert-success' : 'alert alert-error';
+      alertEl.textContent = res.message;
+      if (res.success) {
+        RentSphereUI.showToast(res.message, 'success');
+        e.target.reset();
+      }
+    });
+  </script>
+</body>
+</html>

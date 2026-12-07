@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Hilti TE 1000-AVR Breaker">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="darkMetal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#374151"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="silverMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgGrad)"/>
+  <rect x="28" y="28" width="744" height="544" rx="16" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.55"/>
+  <ellipse cx="400" cy="480" rx="220" ry="34" fill="url(#floorShadow)"/>
+  
+    <g transform="translate(220, 95)">
+      <rect x="95" y="25" width="170" height="65" rx="18" fill="#DC2626" stroke="#991B1B" stroke-width="4"/>
+      <rect x="118" y="45" width="124" height="22" rx="8" fill="#F8FAFC"/>
+      <rect x="125" y="88" width="110" height="155" rx="16" fill="#DC2626" stroke="#111827" stroke-width="4"/>
+      <rect x="145" y="110" width="70" height="95" rx="8" fill="#1F2937"/>
+      <rect x="152" y="243" width="56" height="62" rx="6" fill="#374151"/>
+      <polygon points="168,305 192,305 186,385 180,400 174,385" fill="url(#silverMetal)" stroke="#475569" stroke-width="2"/>
+      <rect x="75" y="145" width="50" height="26" rx="8" fill="#111827"/>
+    </g>
+  
+  <g transform="translate(48, 534)">
+    <rect x="0" y="-22" width="8" height="22" rx="2" fill="#F97316"/>
+    <text x="18" y="-5" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E293B">CONSTRUCTION TOOLS</text>
+  </g>
+</svg>

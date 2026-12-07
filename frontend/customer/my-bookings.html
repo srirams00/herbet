@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Bookings — RentSphere Customer</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/customer.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <div class="portal-shell">
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+    <aside class="portal-sidebar" id="customer-sidebar"></aside>
+
+    <div class="portal-main">
+      <header class="portal-topbar" id="customer-topbar"></header>
+
+      <main class="portal-content">
+        <div class="toolbar-bar" style="background:var(--color-white); border:1px solid var(--color-border); border-radius:var(--radius-md); padding:14px 18px; margin-bottom:18px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+          <div style="display:flex; gap:10px; flex-wrap:wrap; flex:1;">
+            <input type="text" id="mb-search" class="form-control" style="max-width:260px;" placeholder="Search by Booking ID or Equipment...">
+            <select id="mb-status-filter" class="form-control" style="max-width:200px;">
+              <option value="all">All Statuses</option>
+              <option value="Pending">Pending</option>
+              <option value="Approved">Approved</option>
+              <option value="Active">Active</option>
+              <option value="Returned">Returned</option>
+              <option value="Overdue">Overdue</option>
+              <option value="Rejected">Rejected</option>
+              <option value="Cancelled">Cancelled</option>
+            </select>
+          </div>
+          <a href="booking.html" class="btn btn-primary btn-sm">+ Create Booking</a>
+        </div>
+
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Booking ID</th>
+                <th>Equipment</th>
+                <th>Start Date</th>
+                <th>End Date</th>
+                <th>Qty</th>
+                <th>Total Amount</th>
+                <th>Booking Status</th>
+                <th>Payment Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="my-bookings-tbody"></tbody>
+          </table>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/customer.js"></script>
+  <script>
+    RentSphereCustomer.initMyBookings();
+  </script>
+</body>
+</html>

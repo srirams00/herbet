@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Details — RentSphere Customer</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/logo.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/customer.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <div class="portal-shell">
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+    <aside class="portal-sidebar" id="customer-sidebar"></aside>
+
+    <div class="portal-main">
+      <header class="portal-topbar" id="customer-topbar"></header>
+
+      <main class="portal-content" id="booking-details-root">
+        <div class="loading-banner"><span class="spinner"></span><span>Loading booking details...</span></div>
+      </main>
+    </div>
+  </div>
+  <script src="../js/api.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/customer.js"></script>
+  <script>
+    RentSphereCustomer.initBookingDetails();
+  </script>
+</body>
+</html>
